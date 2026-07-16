@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-yandex-image-search-api",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Yandex image search with full-size URLs and filters, via the Apify Yandex Search Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-yandex-image-search-api",
+      "source": "./apify-yandex-image-search-api",
+      "skills": "./",
+      "description": "Search Yandex Images and get full-size image URLs, hosting pages, and sources as JSON, filtered by type, color, orientation, file type, exact size, site, and recency.",
+      "keywords": ["apify", "yandex", "image-search", "images-api", "image-dataset", "json", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
