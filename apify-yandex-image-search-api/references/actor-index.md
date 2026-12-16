@@ -13,7 +13,7 @@ The primary Actor for this skill, plus the Actors worth chaining for adjacent im
 | Find where a known image appears on the web | `johnvc/yandex-reverse-image-search` | Reverse lookup by image URL. |
 | Google Images equivalent | `johnvc/google-images-api` | Same job on Google's index. |
 | Full Yandex web SERP | `johnvc/Scrape-Yandex` | Same Actor, organic mode; see the Yandex search API skill. |
-| Track keyword ranks on Yandex | `johnvc/yandex-scrape-yandex-search-results-at-scale---per-result` | Per-result billing; the rank-tracking edition. |
+| Track keyword ranks on Yandex | `johnvc/Scrape-Yandex` | Same Actor; see the companion Yandex rank tracker skill. |
 
 ## How to extend
 

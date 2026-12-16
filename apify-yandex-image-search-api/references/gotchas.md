@@ -4,7 +4,7 @@ Cost guardrails, error recovery, and input quirks. The agent reads this on deman
 
 ## Cost guardrails
 
-Pricing model: pay per event. At the time of writing: a one-time start fee of about $0.08 per run, plus about $0.10 per page of results processed on the free tier (volume discounts bring pages to $0.05), plus a negligible per-result fee. Confirm the live price on the Store card or with `apify actors info "johnvc/Scrape-Yandex" --json --user-agent apify-awesome-skills/apify-yandex-image-search-api 2>/dev/null` (look at `pricingInfo`).
+Pricing model: pay per event. At the time of writing, on the free plan: a setup fee of about $0.08 per run, charged only once the first page is delivered, plus about $0.05 per page of results. One page fee covers every result type you turned on for that page, so ads or a knowledge graph do not add to the bill. Paid plans pay less (Bronze about $0.07 setup and $0.035 per page). A run that returns nothing is not charged. Confirm the live price with `apify actors info "johnvc/Scrape-Yandex" --json --user-agent apify-awesome-skills/apify-yandex-image-search-api 2>/dev/null` (look at `pricingInfo`), or on the Store card.
 
 Estimate before running: cost is about $0.08 + (`max_pages` times the per-page price). The image filters do not change the price; they change how many rows a page yields.
 

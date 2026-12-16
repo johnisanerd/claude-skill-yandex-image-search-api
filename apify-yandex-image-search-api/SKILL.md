@@ -104,4 +104,4 @@ See `references/gotchas.md` for cost guardrails and error recovery, and `referen
 
 - Yandex Reverse Image Search API: https://apify.com/johnvc/yandex-reverse-image-search?fpr=9n7kx3&fp_sid=skillrepo
 - Google Images API: https://apify.com/johnvc/google-images-api?fpr=9n7kx3&fp_sid=skillrepo
-- Yandex Search, pay per result edition (rank tracking): https://apify.com/johnvc/yandex-scrape-yandex-search-results-at-scale---per-result?fpr=9n7kx3&fp_sid=skillrepo
+- Yandex rank tracking skill (same Actor): https://github.com/johnisanerd/claude-skill-yandex-rank-tracker
